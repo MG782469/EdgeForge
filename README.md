@@ -238,5 +238,3 @@ reference data.
   Its tokenizer files are included in `tests/fixtures`; the weights are downloaded separately.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp), whose Q4_0 format inspired the block layout used here, and
   which serves as the comparison baseline.
-
-Built for BIOS V2, "Your Own Inference Engine" track.
