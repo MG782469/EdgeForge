@@ -7,7 +7,7 @@ answer, and you see the engine's threads working live.
 # WSL, once: Node.js 18+ (no npm install needed: the web app in studio/web/dist is prebuilt)
 sudo apt install -y nodejs
 # start (defaults: ~/edgeforge-data/tinyllama, ~/edgeforge-data/tinyllama-q4.efq, ~/ef-build/edgeforge)
-cd "/mnt/c/Users/BIT/OneDrive/Desktop/bios Hackathon"
+cd ~/EdgeForge
 bash studio/run.sh
 # then open http://localhost:8790 in the Windows browser
 ```
